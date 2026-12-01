@@ -1,0 +1,6 @@
+[Unit]
+Description=Import MTS Exolve voice history into Codex
+[Service]
+Type=oneshot
+TimeoutStartSec=3h
+ExecStart=/usr/bin/docker run --rm --read-only --cap-drop=ALL --security-opt=no-new-privileges -v %h/mts-voice:/app/mts-voice:ro -v %h/.config/mts-voice:/run/secrets:ro --entrypoint python zarya-mts-capi-etl:1 /app/mts-voice/collector.py
