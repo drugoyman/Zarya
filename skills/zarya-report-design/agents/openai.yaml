@@ -1,0 +1,4 @@
+interface:
+  display_name: "Дизайн отчётов и приложений Зари"
+  short_description: "Glass-панели, динамика по каналам и формы Зари"
+  default_prompt: "Используй $zarya-report-design для оформления отчёта или внутреннего приложения Зари."
