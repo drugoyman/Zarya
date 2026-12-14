@@ -1,10 +1,10 @@
 # Навыки проекта «Заря»
 
-Публичные версии навыков Codex. Обновлено 13 декабря 2026 года. [Каталог и статус готовности](CATALOG.md).
+Публичные версии навыков Codex. Обновлено 14 декабря 2026 года. [Каталог и статус готовности](CATALOG.md).
 
 | Навык | Назначение |
 |---|---|
-| [zarya-report-design](skills/zarya-report-design/SKILL.md) | Glass-дизайн внутренних приложений и отчётов, статусы и динамика по каналам |
+| [zarya-report-design](skills/zarya-report-design/SKILL.md) | Дизайн «Пульса Зари» для приложений и отчётов, [настройки вида](skills/zarya-report-design/references/pulse-ui.md) и [CSS-основа](skills/zarya-report-design/assets/pulse.css) |
 | [mango-staff-mobile-setup](skills/mango-staff-mobile-setup/SKILL.md) | Мобильные номера Mango, схемы, АОН и порученные тесты |
 | [zarya-crm-semantic-layer](skills/zarya-crm-semantic-layer/SKILL.md) | Чтение Озера и интерпретация CRM-показателей |
 | [zarya-unrecognized-cities](skills/zarya-unrecognized-cities/SKILL.md) | Только новые незаполненные привязки городов в исходном порядке |

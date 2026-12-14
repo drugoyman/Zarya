@@ -1,10 +1,10 @@
 # Каталог навыков Зари
 
-Обновлено 13.12.2026. Каталог включает рабочие методики и подготовительные материалы.
+Обновлено 14.12.2026. Каталог включает рабочие методики и подготовительные материалы.
 
 | Навык | Назначение |
 |---|---|
-| [zarya-report-design](skills/zarya-report-design/SKILL.md) | Светлая и тёмная темы Glass, отчёты, графики и формы |
+| [zarya-report-design](skills/zarya-report-design/SKILL.md) | Пульс Зари · дизайн отчётов, графиков и форм, темы Glass, движение и настройки вида |
 | [mango-staff-mobile-setup](skills/mango-staff-mobile-setup/SKILL.md) | Мобильные номера Mango, схемы, АОН и порученные тесты |
 | [zarya-crm-semantic-layer](skills/zarya-crm-semantic-layer/SKILL.md) | Чтение Озера и интерпретация CRM-показателей |
 | [zarya-unrecognized-cities](skills/zarya-unrecognized-cities/SKILL.md) | Только новые незаполненные привязки городов в исходном порядке |
@@ -25,6 +25,8 @@
 | [zarya-client-questionnaire](skills/zarya-client-questionnaire/SKILL.md) | Логика анкеты КЦ и подготовка переноса в Битрикс24 |
 
 ## Последнее дополнение
+
+14.12.2026 в [навыке дизайна](skills/zarya-report-design/SKILL.md) объединены [три оформления и 17 настроек вида](skills/zarya-report-design/references/pulse-ui.md), [базовые стили CSS](skills/zarya-report-design/assets/pulse.css) и проверки интерактивных отчётов.
 
 13.12.2026 добавлен [дизайн отчётов и приложений](skills/zarya-report-design/SKILL.md). В навыке ChatApp опубликована [спецификация импорта лидов из Битрикс24](skills/zarya-chatapp-campaigns/references/bitrix-lead-import.md).
 
